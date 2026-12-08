@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-06T20:42:21.695Z",
+  "checkedAt": "2026-12-08T02:16:44.238Z",
   "sources": [
     {
       "name": "USITC Harmonized Tariff Schedule",
       "url": "https://www.usitc.gov/harmonized_tariff_information/hts/archive/list",
       "snapshot": "2026 Revision 23",
-      "latest": "2026 HTS Revision 23",
-      "status": "current"
+      "latest": "2026 HTS Revision 24",
+      "status": "newer"
     },
     {
       "name": "UN Comtrade U.S. monthly imports",
