@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T10:09:11.279Z",
+  "checkedAt": "2026-12-16T05:59:45.881Z",
   "sources": [
     {
       "name": "USITC Harmonized Tariff Schedule",
@@ -12,8 +12,8 @@
       "name": "UN Comtrade U.S. monthly imports",
       "url": "https://comtradeplus.un.org/DataAvailability",
       "snapshot": "2026-08",
-      "latest": "2026-08",
-      "status": "current"
+      "latest": "2026-09",
+      "status": "newer"
     }
   ]
 }
